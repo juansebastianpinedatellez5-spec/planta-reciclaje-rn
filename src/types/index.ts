@@ -22,10 +22,41 @@ export interface Recepcion {
 // Es Recepcion sin "id": el id lo pone el servidor.
 export type CrearRecepcionPayload = Omit<Recepcion, 'id'>;
 
-
 // Lo que devuelve la lista de camiones: los datos y de donde salieron.
 // "red" = vienen de la API. "cache" = vienen de la copia guardada (sin internet).
 export interface RecepcionesConOrigen {
   recepciones: Recepcion[];
   origen: 'red' | 'cache';
 }
+
+// ===== AUTENTICACION =====
+
+// Los dos tokens que da el servidor al iniciar sesion.
+export interface AuthTokens {
+  accessToken: string;
+  refreshToken: string;
+}
+
+// Datos del usuario que inicio sesion.
+export interface AuthUser {
+  id: number;
+  username: string;
+  email: string;
+  firstName: string;
+  lastName: string;
+  image?: string;
+}
+
+// Lo que escribe el usuario en el formulario de login.
+export interface LoginCredentials {
+  username: string;
+  password: string;
+}
+
+// Respuesta del servidor al iniciar sesion: datos del usuario + los dos tokens.
+export interface AuthResponse extends AuthTokens, AuthUser {
+  image: string;
+}
+
+// Respuesta de /auth/me: los datos del usuario, sin tokens.
+export type AuthProfile = AuthUser;
