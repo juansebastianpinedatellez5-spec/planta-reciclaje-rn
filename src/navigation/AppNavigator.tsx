@@ -74,7 +74,7 @@ function HomeStackNavigator(): React.JSX.Element {
 
 const Tab = createBottomTabNavigator<RootTabParamList>();
 
-export function RootNavigator(): React.JSX.Element {
+export function AppNavigator(): React.JSX.Element {
   // Cuantos camiones prioritarios hay. Se actualiza solo cuando cambia el store.
   const cantidadPrioritarias = usePrioritariasStore(
     (state) => state.ids.length,
