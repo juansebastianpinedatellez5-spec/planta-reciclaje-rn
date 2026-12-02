@@ -28,3 +28,9 @@ export type RootTabParamList = {
   Favorites: undefined;
   Settings: undefined;
 };
+
+
+// Pantallas cuando NO hay sesion iniciada.
+export type AuthStackParamList = {
+  Login: undefined;
+};
