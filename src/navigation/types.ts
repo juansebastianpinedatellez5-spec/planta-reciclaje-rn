@@ -27,6 +27,7 @@ export type RootTabParamList = {
   Home: NavigatorScreenParams<HomeStackParamList> | undefined;
   Favorites: undefined;
   Settings: undefined;
+  Profile: undefined;
 };
 
 

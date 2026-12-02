@@ -16,6 +16,7 @@ import { CreateScreen } from '../screens/CreateScreen';
 import { EditScreen } from '../screens/EditScreen';
 import { FavoritesScreen } from '../screens/FavoritesScreen';
 import { SettingsScreen } from '../screens/SettingsScreen';
+import { ProfileScreen } from '../screens/ProfileScreen';
 import { usePrioritariasStore } from '../stores/prioritariasStore';
 import { COLORS, TYPOGRAPHY } from '../theme';
 import type { HomeStackParamList, RootTabParamList } from './types';
@@ -92,8 +93,10 @@ export function AppNavigator(): React.JSX.Element {
             nombreIcono = focused ? 'car' : 'car-outline';
           } else if (route.name === 'Favorites') {
             nombreIcono = focused ? 'star' : 'star-outline';
-          } else {
+            } else if (route.name === 'Settings') {
             nombreIcono = focused ? 'settings' : 'settings-outline';
+          } else {
+            nombreIcono = focused ? 'person' : 'person-outline';
           }
           return <Ionicons name={nombreIcono} size={size} color={color} />;
         },
@@ -135,6 +138,17 @@ export function AppNavigator(): React.JSX.Element {
           // Como Prioritarias, esta pestana no tiene Stack: enciende su header.
           headerShown: true,
           title: 'Ajustes',
+          ...HEADER_OPTIONS,
+        }}
+      />
+          <Tab.Screen
+        name="Profile"
+        component={ProfileScreen}
+        options={{
+          tabBarLabel: 'Perfil',
+          // Como Prioritarias y Ajustes, esta pestana no tiene Stack: enciende su header.
+          headerShown: true,
+          title: 'Mi perfil',
           ...HEADER_OPTIONS,
         }}
       />
