@@ -11,12 +11,7 @@ interface Props {
 
 export function TarjetaCamion({ item, onPress }: Props): React.JSX.Element {
   const toggle = useFavoritos((s) => s.toggle);
-//@@m4:v1
   const esFavorito = useFavoritos.getState().ids.includes(item.id);
-//@@m4:otras
-  const ids = useFavoritos((s) => s.ids);
-  const esFavorito = ids.includes(item.id);
-//@@m4:fin
 
   return (
     <View style={styles.fila}>
@@ -48,11 +43,7 @@ export function TarjetaCamion({ item, onPress }: Props): React.JSX.Element {
 
 const styles = StyleSheet.create({
   fila: {
-//@@m1:v0
     flexDirection: 'column',
-//@@m1:otras
-    flexDirection: 'row',
-//@@m1:fin
     alignItems: 'center',
     gap: theme.spacing.md,
     padding: theme.spacing.md,
@@ -61,11 +52,7 @@ const styles = StyleSheet.create({
     borderRadius: theme.radius.md,
   },
   contenido: {
-//@@m1:v1
-    flex: 0,
-//@@m1:otras
     flex: 1,
-//@@m1:fin
     flexDirection: 'row',
     alignItems: 'center',
     gap: theme.spacing.md,
@@ -75,13 +62,8 @@ const styles = StyleSheet.create({
     height: 44,
     borderRadius: 22,
     backgroundColor: theme.colors.primary,
-//@@m1:v2
-    alignItems: 'flex-start',
-    justifyContent: 'flex-end',
-//@@m1:otras
     alignItems: 'center',
     justifyContent: 'center',
-//@@m1:fin
   },
   inicial: { color: theme.colors.text, fontSize: theme.fontSize.lg, fontWeight: '700' },
   info: { flex: 1, gap: 2 },

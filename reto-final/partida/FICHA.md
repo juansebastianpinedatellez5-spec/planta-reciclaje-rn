@@ -9,7 +9,7 @@
 | Entidad | `Camion` · colección `/camiones` |
 | Campos | `nombre`, `placa` (texto), `peso` (número), `material` (plastico / carton / vidrio) |
 | API | http://localhost:4673 |
-| Usuario / contraseña | `capitan` / `rescate-209a` |
+| Usuario / contraseña | `capitan` / `rescate-269a` |
 
 ## 🐞 Reporte de QA
 

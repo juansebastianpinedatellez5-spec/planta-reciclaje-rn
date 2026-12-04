@@ -15,11 +15,7 @@ export function ListaScreen({ navigation }: ListaScreenProps): React.JSX.Element
   }, [data, busqueda]);
 
   const abrir = (id: number) => {
-//@@m3:v1
-    navigation.navigate('Detalles', { id });
-//@@m3:otras
     navigation.navigate('Detalle', { id });
-//@@m3:fin
   };
 
   if (isLoading) {
@@ -30,8 +26,6 @@ export function ListaScreen({ navigation }: ListaScreenProps): React.JSX.Element
     );
   }
 
-//@@m5:v2
-//@@m5:otras
   if (isError) {
     return (
       <View style={styles.centro}>
@@ -43,7 +37,6 @@ export function ListaScreen({ navigation }: ListaScreenProps): React.JSX.Element
     );
   }
 
-//@@m5:fin
   return (
     <View style={styles.contenedor}>
       <TextInput
@@ -51,18 +44,10 @@ export function ListaScreen({ navigation }: ListaScreenProps): React.JSX.Element
         placeholder="Buscar camiones..."
         placeholderTextColor={theme.colors.textMuted}
         value={busqueda}
-//@@m2:v1
-//@@m2:otras
-        onChangeText={setBusqueda}
-//@@m2:fin
       />
       <FlatList
         data={filtrados}
-//@@m2:v0
-        keyExtractor={(item) => item.nombre}
-//@@m2:otras
         keyExtractor={(item) => String(item.id)}
-//@@m2:fin
         renderItem={({ item }) => <TarjetaCamion item={item} onPress={() => abrir(item.id)} />}
         ListEmptyComponent={<Text style={styles.vacio}>Sin resultados.</Text>}
         contentContainerStyle={{ paddingBottom: theme.spacing.xl }}

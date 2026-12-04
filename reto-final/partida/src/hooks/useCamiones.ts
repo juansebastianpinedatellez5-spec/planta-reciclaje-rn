@@ -16,11 +16,7 @@ export function useLista() {
 
 export function useDetalle(id: number) {
   return useQuery({
-//@@m5:v0
     queryKey: ['camiones', 'detalle'],
-//@@m5:otras
-    queryKey: claves.detalle(id),
-//@@m5:fin
     queryFn: async () => (await api.get<Camion>(`/camiones/${id}`)).data,
   });
 }
@@ -29,10 +25,6 @@ export function useCrear() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async (nuevo: NuevoCamion) => (await api.post<Camion>('/camiones', nuevo)).data,
-//@@m5:v1
-    onSuccess: () => {},
-//@@m5:otras
     onSuccess: () => queryClient.invalidateQueries({ queryKey: claves.todos }),
-//@@m5:fin
   });
 }

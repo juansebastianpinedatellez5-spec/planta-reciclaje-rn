@@ -11,11 +11,7 @@ export const api = axios.create({ baseURL: API_URL, timeout: 10000 });
 api.interceptors.request.use(async (config) => {
   const token = await getAccessToken();
   if (token) {
-//@@m8:v0
     config.headers.Authorization = token;
-//@@m8:otras
-    config.headers.Authorization = `Bearer ${token}`;
-//@@m8:fin
   }
   return config;
 });
@@ -36,16 +32,9 @@ api.interceptors.response.use(
       }
       try {
         const nuevos = await refrescar(refreshToken);
-//@@m8:v1
-//@@m8:otras
         await saveTokens(nuevos);
-//@@m8:fin
-//@@m8:v2
-        return axios(original);
-//@@m8:otras
         original.headers.Authorization = `Bearer ${nuevos.accessToken}`;
         return api(original);
-//@@m8:fin
       } catch {
         await useAuth.getState().salir();
         return Promise.reject(error);

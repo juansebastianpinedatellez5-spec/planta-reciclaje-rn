@@ -4,11 +4,7 @@ import type { BottomTabScreenProps } from '@react-navigation/bottom-tabs';
 
 export type InicioStackParamList = {
   Lista: undefined;
-//@@m3:v0
-  Detalle: undefined;
-//@@m3:otras
   Detalle: { id: number };
-//@@m3:fin
 };
 
 export type TabsParamList = {

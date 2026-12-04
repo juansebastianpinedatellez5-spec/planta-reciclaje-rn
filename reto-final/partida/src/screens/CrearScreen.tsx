@@ -19,10 +19,7 @@ export function CrearScreen({ navigation }: CrearScreenProps): React.JSX.Element
     reset,
     formState: { errors, isSubmitting },
   } = useForm<EntradaCamion, unknown, SalidaCamion>({
-//@@m6:v0
-//@@m6:otras
     resolver: zodResolver(esquemaCamion),
-//@@m6:fin
     defaultValues: { nombre: '', placa: '' },
   });
 
@@ -102,11 +99,7 @@ export function CrearScreen({ navigation }: CrearScreenProps): React.JSX.Element
         style={styles.boton}
         disabled={isSubmitting}
         accessibilityRole="button"
-//@@m6:v2
-        onPress={() => onSubmit(getValues() as SalidaCamion)}
-//@@m6:otras
         onPress={handleSubmit(onSubmit)}
-//@@m6:fin
       >
         <Text style={styles.textoBoton}>{isSubmitting ? 'Guardando...' : 'Guardar'}</Text>
       </Pressable>
