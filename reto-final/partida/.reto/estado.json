@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "dominio": "Planta de reciclaje",
+  "slug": "planta-de-reciclaje",
+  "entidad": {
+    "tipo": "camion",
+    "Tipo": "Camion",
+    "coleccion": "camiones",
+    "Coleccion": "Camiones",
+    "texto": "placa",
+    "numero": "peso",
+    "categoria": "material",
+    "opciones": [
+      "plastico",
+      "carton",
+      "vidrio"
+    ]
+  },
+  "variantes": {
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 0,
+    "6": 1,
+    "7": 2,
+    "8": 0
+  },
+  "puerto": 4673,
+  "usuario": "capitan",
+  "clave": "rescate-209a",
+  "secreto": "0538b595c0addad18f4f19d8525b825ea8773bde29351c1a",
+  "inicio": 1796428183403,
+  "misiones": {},
+  "pistas": {},
+  "jefe": null,
+  "expiraAntesDe": 0
+}

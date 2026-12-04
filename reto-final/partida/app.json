@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Rescate Planta de reciclaje",
+    "slug": "reto-planta-de-reciclaje",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

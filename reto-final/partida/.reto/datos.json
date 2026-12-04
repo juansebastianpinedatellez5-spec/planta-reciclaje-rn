@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nombre": "Camion Firme",
+    "placa": "Placa D",
+    "peso": 10,
+    "material": "plastico"
+  },
+  {
+    "id": 2,
+    "nombre": "Camion Gigante",
+    "placa": "Placa F",
+    "peso": 33,
+    "material": "carton"
+  },
+  {
+    "id": 3,
+    "nombre": "Camion Libre",
+    "placa": "Placa D",
+    "peso": 16,
+    "material": "vidrio"
+  },
+  {
+    "id": 4,
+    "nombre": "Camion Estelar",
+    "placa": "Placa A",
+    "peso": 96,
+    "material": "plastico"
+  },
+  {
+    "id": 5,
+    "nombre": "Camion Ágil",
+    "placa": "Placa A",
+    "peso": 17,
+    "material": "carton"
+  },
+  {
+    "id": 6,
+    "nombre": "Camion Leal",
+    "placa": "Placa C",
+    "peso": 22,
+    "material": "vidrio"
+  },
+  {
+    "id": 7,
+    "nombre": "Camion Brillante",
+    "placa": "Placa B",
+    "peso": 86,
+    "material": "plastico"
+  },
+  {
+    "id": 8,
+    "nombre": "Camion Veloz",
+    "placa": "Placa A",
+    "peso": 5,
+    "material": "carton"
+  },
+  {
+    "id": 9,
+    "nombre": "Camion Tenaz",
+    "placa": "Placa C",
+    "peso": 52,
+    "material": "vidrio"
+  },
+  {
+    "id": 10,
+    "nombre": "Camion Sutil",
+    "placa": "Placa C",
+    "peso": 82,
+    "material": "plastico"
+  },
+  {
+    "id": 11,
+    "nombre": "Camion Genial",
+    "placa": "Placa A",
+    "peso": 20,
+    "material": "carton"
+  },
+  {
+    "id": 12,
+    "nombre": "Camion Feliz",
+    "placa": "Placa A",
+    "peso": 61,
+    "material": "vidrio"
+  },
+  {
+    "id": 13,
+    "nombre": "Camion Valiente",
+    "placa": "Placa D",
+    "peso": 57,
+    "material": "plastico"
+  },
+  {
+    "id": 14,
+    "nombre": "Camion Audaz",
+    "placa": "Placa C",
+    "peso": 71,
+    "material": "carton"
+  },
+  {
+    "id": 15,
+    "nombre": "Camion Feroz",
+    "placa": "Placa B",
+    "peso": 63,
+    "material": "vidrio"
+  },
+  {
+    "id": 16,
+    "nombre": "Camion Alegre",
+    "placa": "Placa C",
+    "peso": 9,
+    "material": "plastico"
+  },
+  {
+    "id": 17,
+    "nombre": "Camion Elegante",
+    "placa": "Placa B",
+    "peso": 35,
+    "material": "carton"
+  },
+  {
+    "id": 18,
+    "nombre": "Camion Fugaz",
+    "placa": "Placa B",
+    "peso": 49,
+    "material": "vidrio"
+  },
+  {
+    "id": 19,
+    "nombre": "Camion Noble",
+    "placa": "Placa F",
+    "peso": 80,
+    "material": "plastico"
+  },
+  {
+    "id": 20,
+    "nombre": "Camion Ágil",
+    "placa": "Placa A",
+    "peso": 43,
+    "material": "carton"
+  }
+]
