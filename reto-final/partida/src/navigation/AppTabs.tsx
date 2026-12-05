@@ -33,6 +33,7 @@ export function AppTabs(): React.JSX.Element {
       />
       <Tab.Screen name="Favoritos" component={FavoritosScreen} options={{ tabBarIcon: icono('⭐') }} />
       <Tab.Screen name="Crear" component={CrearScreen} options={{ title: 'Nuevo', tabBarIcon: icono('➕') }} />
+      <Tab.Screen name="Panel" component={PanelScreen} options={{ title: 'Panel del jugador', tabBarIcon: icono('🎮') }} />
     </Tab.Navigator>
   );
 }

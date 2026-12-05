@@ -20,6 +20,8 @@ El buscador de camiones tenía value={busqueda} pero no tenía onChangeText, ent
 
 > ¿Qué error de navegación encontraste y cómo lo detectaste?
 
+La pestaña Panel no salía aunque PanelScreen estaba importado en AppTabs, porque faltaba registrarla con Tab.Screen. La agregué después de Crear y ahora junto a Camiones, Favoritos y Nuevo aparece el Panel del jugador con mi XP. Lo comprobé con pnpm type-check sin errores.
+
 ## Misión 4
 
 > ¿Por qué la estrella no reaccionaba (o reaccionaba mal)? ¿Qué regla de Zustand se rompía?
