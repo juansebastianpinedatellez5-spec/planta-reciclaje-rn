@@ -31,7 +31,9 @@
   "clave": "rescate-269a",
   "secreto": "71e6e6476f2c97df5698c1a28e6403047d8472161a55ca57",
   "inicio": 1796428709595,
-  "misiones": {},
+  "misiones": {
+    "1": 1796429724775
+  },
   "pistas": {},
   "jefe": null,
   "expiraAntesDe": 0

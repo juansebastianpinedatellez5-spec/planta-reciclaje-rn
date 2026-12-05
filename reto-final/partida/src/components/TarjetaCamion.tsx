@@ -43,7 +43,7 @@ export function TarjetaCamion({ item, onPress }: Props): React.JSX.Element {
 
 const styles = StyleSheet.create({
   fila: {
-    flexDirection: 'column',
+    flexDirection: 'row',
     alignItems: 'center',
     gap: theme.spacing.md,
     padding: theme.spacing.md,

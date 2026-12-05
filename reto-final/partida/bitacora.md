@@ -8,6 +8,8 @@
 
 > ¿Qué propiedad de Flexbox estaba mal y cómo se veía la tarjeta antes y después?
 
+En la tarjeta de los camiones el estilo fila tenía flexDirection en column, entonces el avatar, la placa y el peso y la estrella salían uno debajo del otro. Lo cambié a row y ahora todo queda en una sola fila horizontal.
+
 ## Misión 2
 
 > ¿Qué fallaba en la lista o el buscador y por qué importa la key?
