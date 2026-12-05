@@ -138,5 +138,12 @@
     "placa": "Placa A",
     "peso": 43,
     "material": "carton"
+  },
+  {
+    "id": 21,
+    "nombre": "Camion Reciclador",
+    "placa": "ABC123",
+    "peso": 12,
+    "material": "vidrio"
   }
 ]

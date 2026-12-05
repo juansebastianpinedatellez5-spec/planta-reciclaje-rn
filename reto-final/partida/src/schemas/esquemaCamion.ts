@@ -4,7 +4,7 @@ import { CATEGORIAS } from '../config';
 export const esquemaCamion = z.object({
   nombre: z.string().trim().min(3, 'Mínimo 3 caracteres'),
   placa: z.string().trim().min(2, 'Obligatorio'),
-  peso: z.number({ error: 'Debe ser un número' }).min(0, 'No puede ser negativo'),
+  peso: z.coerce.number({ error: 'Debe ser un número' }).min(0, 'No puede ser negativo'),
   material: z.enum(CATEGORIAS, { error: 'Elige una opción' }),
 });
 

@@ -38,6 +38,8 @@ useDetalle usaba la misma queryKey para todos los camiones, entonces TanStack Qu
 
 > ¿Qué dejaba pasar el formulario? Escribe el registro que creaste.
 
+El campo peso siempre fallaba porque el TextInput entrega texto y z.number() rechazaba "12". Lo cambié a z.coerce.number() para convertirlo a número antes de validar. Creé el camión Camion Reciclador con placa ABC123, peso 12 y material vidrio, y la API respondió 201.
+
 ## Misión 7
 
 > ¿Por qué se perdían los favoritos al recargar?
