@@ -145,5 +145,19 @@
     "placa": "ABC123",
     "peso": 12,
     "material": "vidrio"
+  },
+  {
+    "id": 22,
+    "nombre": "Juan Perez",
+    "placa": "LMU-125",
+    "peso": 89,
+    "material": "carton"
+  },
+  {
+    "id": 23,
+    "nombre": "lUNA oRDOÑWEZ",
+    "placa": "QWE-098",
+    "peso": 33,
+    "material": "carton"
   }
 ]

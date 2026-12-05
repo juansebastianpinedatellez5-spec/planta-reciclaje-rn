@@ -55,3 +55,5 @@ Primero el interceptor mandaba el token sin Bearer y todas las peticiones de cam
 ## Misión 9
 
 > Jefe final: ¿qué hiciste para que tu app resistiera la API hostil?
+
+El QueryClient de App.tsx tenía retry: false y con los errores 500 del jefe la lista de camiones se quedaba en error. Lo cambié a retry: 3 y TanStack Query reintentó solo. Los tokens de 15 segundos se renovaron con el refresh de la misión 8 mientras abría camiones y creaba uno nuevo.
