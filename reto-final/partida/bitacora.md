@@ -50,6 +50,8 @@ Los camiones favoritos se perdían al recargar porque App.tsx tenía un useEffec
 
 > Describe el flujo 401 → refresh → reintento tal como lo viste en tu API.
 
+Primero el interceptor mandaba el token sin Bearer y todas las peticiones de camiones daban 401. Lo corregí a Bearer. Después de node reto.mjs expirar vi en la API: GET /camiones/4 dio 401, luego POST /auth/refresh dio 200 y el reintento de GET /camiones/4 dio 200 con el token nuevo, sin volver al login.
+
 ## Misión 9
 
 > Jefe final: ¿qué hiciste para que tu app resistiera la API hostil?
