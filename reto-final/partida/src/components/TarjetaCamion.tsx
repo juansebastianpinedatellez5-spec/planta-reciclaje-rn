@@ -11,7 +11,8 @@ interface Props {
 
 export function TarjetaCamion({ item, onPress }: Props): React.JSX.Element {
   const toggle = useFavoritos((s) => s.toggle);
-  const esFavorito = useFavoritos.getState().ids.includes(item.id);
+  const ids = useFavoritos((s) => s.ids);
+  const esFavorito = ids.includes(item.id);
 
   return (
     <View style={styles.fila}>

@@ -26,6 +26,8 @@ La pestaña Panel no salía aunque PanelScreen estaba importado en AppTabs, porq
 
 > ¿Por qué la estrella no reaccionaba (o reaccionaba mal)? ¿Qué regla de Zustand se rompía?
 
+La estrella de la tarjeta del camión usaba useFavoritos.getState(), que lee el estado una vez y no se suscribe, por eso no cambiaba al tocarla aunque Favoritos sí. Lo cambié por el hook con selector useFavoritos((s) => s.ids) y ahora la estrella se actualiza al instante.
+
 ## Misión 5
 
 > ¿Qué hacía mal TanStack Query y cómo lo comprobaste?
