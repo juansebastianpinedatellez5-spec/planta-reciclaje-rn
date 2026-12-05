@@ -32,6 +32,8 @@ La estrella de la tarjeta del camión usaba useFavoritos.getState(), que lee el 
 
 > ¿Qué hacía mal TanStack Query y cómo lo comprobaste?
 
+useDetalle usaba la misma queryKey para todos los camiones, entonces TanStack Query devolvía de la caché el primero que abrí. La cambié a claves.detalle(id) y ahora cada camión muestra su placa y su peso. Lo comprobé abriendo dos camiones y viendo en la API GET /camiones/3 y /camiones/7.
+
 ## Misión 6
 
 > ¿Qué dejaba pasar el formulario? Escribe el registro que creaste.

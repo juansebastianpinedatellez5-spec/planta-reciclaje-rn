@@ -16,7 +16,7 @@ export function useLista() {
 
 export function useDetalle(id: number) {
   return useQuery({
-    queryKey: ['camiones', 'detalle'],
+    queryKey: claves.detalle(id),
     queryFn: async () => (await api.get<Camion>(`/camiones/${id}`)).data,
   });
 }
