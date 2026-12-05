@@ -11,7 +11,7 @@ export const api = axios.create({ baseURL: API_URL, timeout: 10000 });
 api.interceptors.request.use(async (config) => {
   const token = await getAccessToken();
   if (token) {
-    config.headers.Authorization = token;
+      config.headers.Authorization = `Bearer ${token}`;
   }
   return config;
 });
