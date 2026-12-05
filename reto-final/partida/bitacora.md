@@ -44,6 +44,8 @@ El campo peso siempre fallaba porque el TextInput entrega texto y z.number() rec
 
 > ¿Por qué se perdían los favoritos al recargar?
 
+Los camiones favoritos se perdían al recargar porque App.tsx tenía un useEffect que llamaba a limpiar() al arrancar y borraba los ids que persist acababa de rehidratar desde AsyncStorage. Quité ese useEffect y ahora los favoritos se mantienen después de F5.
+
 ## Misión 8
 
 > Describe el flujo 401 → refresh → reintento tal como lo viste en tu API.
