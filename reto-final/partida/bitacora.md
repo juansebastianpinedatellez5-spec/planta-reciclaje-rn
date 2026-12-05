@@ -14,6 +14,8 @@ En la tarjeta de los camiones el estilo fila tenía flexDirection en column, ent
 
 > ¿Qué fallaba en la lista o el buscador y por qué importa la key?
 
+El buscador de camiones tenía value={busqueda} pero no tenía onChangeText, entonces el estado nunca cambiaba y no se podía escribir. Agregué onChangeText={setBusqueda} y ahora filtra los camiones por nombre. La key usa el id porque hay dos camiones con el mismo nombre.
+
 ## Misión 3
 
 > ¿Qué error de navegación encontraste y cómo lo detectaste?

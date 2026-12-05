@@ -44,6 +44,7 @@ export function ListaScreen({ navigation }: ListaScreenProps): React.JSX.Element
         placeholder="Buscar camiones..."
         placeholderTextColor={theme.colors.textMuted}
         value={busqueda}
+        onChangeText={setBusqueda}
       />
       <FlatList
         data={filtrados}
